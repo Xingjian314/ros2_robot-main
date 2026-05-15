@@ -1,0 +1,7 @@
+{
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/hybridAstar/hybridastar-new/include/**",
+        "${workspaceFolder}/ui-by-op/src/**"
+    ],
+    "cmake.sourceDirectory": "/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op"
+}

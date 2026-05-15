@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="3">
+    <name>hybrid_a_star_zm0612</name>
+    <version>0.0.0</version>
+    <description>The hybrid_a_star package</description>
+    <maintainer email="849742405@qq.com">Zhang Zhimeng</maintainer>
+    <license>BSD</license>
+
+    <buildtool_depend>ament_cmake</buildtool_depend>
+
+    <depend>rclcpp</depend>
+    <depend>nav_msgs</depend>
+    <depend>visualization_msgs</depend>
+    <depend>tf2</depend>
+    <depend>tf2_ros</depend>
+    <depend>tf2_geometry_msgs</depend>
+
+    <export>
+        <build_type>ament_cmake</build_type>
+    </export>
+</package>

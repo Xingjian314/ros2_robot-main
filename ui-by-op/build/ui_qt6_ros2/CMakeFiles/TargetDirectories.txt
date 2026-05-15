@@ -1,0 +1,11 @@
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/uninstall.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/ui_qt6_ros2_uninstall.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/ui_qt6_ros2.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/test.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/edit_cache.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/rebuild_cache.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/list_install_components.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/install.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/install/local.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/install/strip.dir
+/home/liuxingjian/Desktop/proj/ros2_robot-main/ui-by-op/build/ui_qt6_ros2/CMakeFiles/ui_qt6_ros2_autogen.dir

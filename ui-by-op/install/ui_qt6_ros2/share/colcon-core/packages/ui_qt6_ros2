@@ -1,0 +1,1 @@
+cv_bridge:geometry_msgs:libopencv-dev:qt6-base-dev:rclcpp:ros_gz_bridge:ros_gz_image:ros_gz_sim:sensor_msgs
